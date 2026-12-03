@@ -1,0 +1,41 @@
+{
+  "version": "demo-1.0",
+  "mae_test": 0.6,
+  "mae_base": 5.36,
+  "filas": 480,
+  "demo": true,
+  "rutas_entrenamiento": [
+    [
+      "breta\u00f1a",
+      "iquitos"
+    ],
+    [
+      "breta\u00f1a",
+      "requena"
+    ],
+    [
+      "iquitos",
+      "breta\u00f1a"
+    ],
+    [
+      "iquitos",
+      "nauta"
+    ],
+    [
+      "iquitos",
+      "requena"
+    ],
+    [
+      "nauta",
+      "iquitos"
+    ],
+    [
+      "requena",
+      "breta\u00f1a"
+    ],
+    [
+      "requena",
+      "iquitos"
+    ]
+  ]
+}

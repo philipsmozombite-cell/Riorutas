@@ -1,0 +1,301 @@
+origen,destino,tipo_embarcacion,sentido,temporada,distancia_km,duracion_horas
+Iquitos,Nauta,ferry,surcada,creciente,100,6.408056
+Bretaña,Iquitos,ferry,bajada,creciente,350,14.840833
+Iquitos,Requena,ferry,surcada,creciente,160,9.536944
+Iquitos,Tamshiyacu,rapido,surcada,creciente,35,1.719167
+Iquitos,Tamshiyacu,rapido,surcada,creciente,35,1.538889
+Bretaña,Nauta,ferry,bajada,creciente,260,11.739167
+Bretaña,Iquitos,rapido,bajada,vaciante,350,11.475
+Iquitos,Jenaro Herrera,lancha,surcada,creciente,135,13.285278
+Iquitos,Requena,rapido,surcada,creciente,160,6.326111
+Bretaña,Jenaro Herrera,rapido,bajada,vaciante,225,7.352778
+Bretaña,Nauta,ferry,bajada,creciente,260,12.401667
+Tamshiyacu,Iquitos,lancha,bajada,creciente,35,2.808333
+Iquitos,Jenaro Herrera,ferry,surcada,creciente,135,8.145278
+Iquitos,Tamshiyacu,lancha,surcada,vaciante,35,3.253333
+Iquitos,Jenaro Herrera,ferry,surcada,creciente,135,9.283333
+Jenaro Herrera,Requena,ferry,bajada,creciente,35,1.9775
+Iquitos,Requena,rapido,surcada,creciente,160,5.574722
+Requena,Jenaro Herrera,ferry,surcada,creciente,35,2.840278
+Iquitos,Tamshiyacu,ferry,surcada,vaciante,35,2.611389
+Requena,Bretaña,ferry,surcada,creciente,190,11.543333
+Jenaro Herrera,Bretaña,ferry,surcada,vaciante,225,16.143611
+Iquitos,Jenaro Herrera,ferry,surcada,creciente,135,10.13
+Tamshiyacu,Bretaña,lancha,surcada,creciente,315,30.373889
+Requena,Jenaro Herrera,ferry,surcada,vaciante,35,2.955556
+Iquitos,Tamshiyacu,ferry,surcada,creciente,35,2.470833
+Iquitos,Jenaro Herrera,rapido,surcada,vaciante,135,5.079722
+Bretaña,Iquitos,lancha,bajada,creciente,350,22.519444
+Iquitos,Tamshiyacu,ferry,surcada,vaciante,35,2.86
+Bretaña,Jenaro Herrera,ferry,bajada,creciente,225,10.246944
+Jenaro Herrera,Iquitos,ferry,bajada,vaciante,135,6.909722
+Bretaña,Requena,ferry,bajada,vaciante,190,8.828333
+Bretaña,Requena,rapido,bajada,creciente,190,5.929722
+Bretaña,Requena,lancha,bajada,creciente,190,13.9125
+Iquitos,Requena,ferry,surcada,creciente,160,9.833333
+Bretaña,Tamshiyacu,ferry,bajada,vaciante,315,17.293333
+Iquitos,Tamshiyacu,ferry,surcada,creciente,35,2.546944
+Tamshiyacu,Iquitos,ferry,bajada,vaciante,35,2.612222
+Iquitos,Nauta,rapido,surcada,vaciante,100,4.948056
+Requena,Jenaro Herrera,ferry,surcada,creciente,35,2.518889
+Iquitos,Bretaña,rapido,surcada,creciente,350,12.451944
+Jenaro Herrera,Bretaña,ferry,surcada,vaciante,225,16.036944
+Iquitos,Requena,ferry,surcada,creciente,160,11.776111
+Bretaña,Requena,rapido,bajada,vaciante,190,5.210833
+Requena,Iquitos,rapido,bajada,vaciante,160,5.286111
+Bretaña,Nauta,ferry,bajada,vaciante,260,12.587222
+Iquitos,Requena,ferry,surcada,creciente,160,11.232778
+Jenaro Herrera,Iquitos,lancha,bajada,vaciante,135,10.545833
+Bretaña,Nauta,ferry,bajada,creciente,260,10.472778
+Iquitos,Tamshiyacu,lancha,surcada,creciente,35,3.819444
+Bretaña,Requena,ferry,bajada,creciente,190,9.595556
+Iquitos,Nauta,lancha,surcada,vaciante,100,11.605833
+Nauta,Iquitos,ferry,bajada,creciente,100,5.235278
+Bretaña,Requena,rapido,bajada,creciente,190,5.316111
+Iquitos,Jenaro Herrera,lancha,surcada,creciente,135,14.024167
+Tamshiyacu,Bretaña,rapido,surcada,creciente,315,13.270556
+Iquitos,Tamshiyacu,rapido,surcada,creciente,35,1.792778
+Bretaña,Tamshiyacu,rapido,bajada,creciente,315,8.2575
+Requena,Bretaña,lancha,surcada,vaciante,190,19.831389
+Nauta,Iquitos,ferry,bajada,vaciante,100,5.555278
+Iquitos,Requena,lancha,surcada,creciente,160,17.447778
+Iquitos,Jenaro Herrera,rapido,surcada,creciente,135,4.637778
+Bretaña,Requena,lancha,bajada,creciente,190,11.274167
+Requena,Bretaña,rapido,surcada,creciente,190,6.603889
+Nauta,Bretaña,lancha,surcada,vaciante,260,26.891667
+Bretaña,Requena,ferry,bajada,vaciante,190,9.641944
+Bretaña,Jenaro Herrera,rapido,bajada,creciente,225,5.522778
+Tamshiyacu,Bretaña,ferry,surcada,creciente,315,18.6675
+Iquitos,Requena,ferry,surcada,creciente,160,10.149722
+Bretaña,Jenaro Herrera,rapido,bajada,creciente,225,5.666389
+Tamshiyacu,Iquitos,rapido,bajada,vaciante,35,1.613611
+Bretaña,Requena,ferry,bajada,vaciante,190,8.841389
+Bretaña,Iquitos,lancha,bajada,creciente,350,21.51
+Iquitos,Jenaro Herrera,ferry,surcada,vaciante,135,9.184444
+Nauta,Bretaña,lancha,surcada,creciente,260,28.425556
+Jenaro Herrera,Bretaña,ferry,surcada,vaciante,225,14.569167
+Iquitos,Jenaro Herrera,lancha,surcada,vaciante,135,13.391944
+Bretaña,Requena,rapido,bajada,vaciante,190,6.363333
+Jenaro Herrera,Bretaña,ferry,surcada,creciente,225,16.221944
+Bretaña,Requena,lancha,bajada,creciente,190,12.054722
+Iquitos,Requena,rapido,surcada,vaciante,160,5.685833
+Jenaro Herrera,Requena,rapido,bajada,vaciante,35,1.811667
+Tamshiyacu,Bretaña,lancha,surcada,creciente,315,29.587778
+Bretaña,Tamshiyacu,lancha,bajada,creciente,315,20.543889
+Iquitos,Tamshiyacu,lancha,surcada,creciente,35,3.386111
+Bretaña,Jenaro Herrera,ferry,bajada,vaciante,225,12.888333
+Iquitos,Bretaña,lancha,surcada,creciente,350,32.171389
+Jenaro Herrera,Iquitos,lancha,bajada,vaciante,135,8.970833
+Bretaña,Tamshiyacu,rapido,bajada,vaciante,315,8.199444
+Tamshiyacu,Bretaña,lancha,surcada,creciente,315,33.184722
+Jenaro Herrera,Requena,ferry,bajada,creciente,35,1.986667
+Tamshiyacu,Bretaña,rapido,surcada,creciente,315,10.400278
+Bretaña,Jenaro Herrera,ferry,bajada,creciente,225,9.887222
+Bretaña,Tamshiyacu,rapido,bajada,creciente,315,8.311389
+Jenaro Herrera,Requena,ferry,bajada,creciente,35,2.177778
+Iquitos,Jenaro Herrera,lancha,surcada,creciente,135,13.686389
+Nauta,Bretaña,lancha,surcada,vaciante,260,24.153333
+Bretaña,Nauta,lancha,bajada,creciente,260,18.801667
+Jenaro Herrera,Requena,lancha,bajada,creciente,35,2.9075
+Tamshiyacu,Bretaña,rapido,surcada,vaciante,315,13.224167
+Iquitos,Bretaña,rapido,surcada,vaciante,350,12.462778
+Jenaro Herrera,Requena,rapido,bajada,creciente,35,1.546667
+Bretaña,Iquitos,lancha,bajada,creciente,350,20.778333
+Jenaro Herrera,Requena,ferry,bajada,vaciante,35,2.056389
+Jenaro Herrera,Requena,lancha,bajada,vaciante,35,3.413056
+Tamshiyacu,Bretaña,rapido,surcada,creciente,315,10.045278
+Nauta,Bretaña,rapido,surcada,vaciante,260,11.059444
+Requena,Iquitos,rapido,bajada,vaciante,160,4.633611
+Iquitos,Jenaro Herrera,rapido,surcada,vaciante,135,5.025833
+Requena,Iquitos,rapido,bajada,creciente,160,4.406389
+Jenaro Herrera,Iquitos,lancha,bajada,creciente,135,8.733889
+Iquitos,Jenaro Herrera,ferry,surcada,vaciante,135,9.441111
+Iquitos,Jenaro Herrera,rapido,surcada,vaciante,135,6.628889
+Nauta,Iquitos,rapido,bajada,creciente,100,2.491944
+Requena,Iquitos,lancha,bajada,vaciante,160,11.453333
+Nauta,Iquitos,rapido,bajada,vaciante,100,3.23
+Iquitos,Jenaro Herrera,ferry,surcada,vaciante,135,8.586389
+Bretaña,Nauta,rapido,bajada,creciente,260,6.321111
+Iquitos,Bretaña,ferry,surcada,creciente,350,21.526111
+Requena,Bretaña,rapido,surcada,creciente,190,7.05
+Iquitos,Bretaña,ferry,surcada,creciente,350,19.653889
+Iquitos,Requena,ferry,surcada,creciente,160,11.824722
+Requena,Bretaña,rapido,surcada,vaciante,190,8.87
+Jenaro Herrera,Iquitos,lancha,bajada,vaciante,135,10.991389
+Tamshiyacu,Iquitos,rapido,bajada,creciente,35,1.235833
+Tamshiyacu,Bretaña,rapido,surcada,vaciante,315,13.344722
+Requena,Iquitos,lancha,bajada,creciente,160,12.227222
+Requena,Bretaña,rapido,surcada,vaciante,190,8.779167
+Iquitos,Requena,lancha,surcada,creciente,160,14.634722
+Tamshiyacu,Bretaña,ferry,surcada,vaciante,315,19.876944
+Bretaña,Iquitos,ferry,bajada,vaciante,350,15.584167
+Iquitos,Bretaña,lancha,surcada,vaciante,350,37.793889
+Jenaro Herrera,Iquitos,ferry,bajada,creciente,135,7.565
+Nauta,Iquitos,rapido,bajada,vaciante,100,2.940556
+Bretaña,Iquitos,ferry,bajada,vaciante,350,16.015278
+Bretaña,Iquitos,lancha,bajada,creciente,350,24.446389
+Bretaña,Iquitos,ferry,bajada,vaciante,350,16.356111
+Bretaña,Tamshiyacu,lancha,bajada,vaciante,315,24.740833
+Jenaro Herrera,Iquitos,rapido,bajada,vaciante,135,3.638056
+Requena,Iquitos,rapido,bajada,creciente,160,5.080556
+Iquitos,Requena,ferry,surcada,vaciante,160,10.928056
+Jenaro Herrera,Iquitos,lancha,bajada,creciente,135,8.498889
+Jenaro Herrera,Bretaña,ferry,surcada,creciente,225,13.687222
+Jenaro Herrera,Requena,rapido,bajada,vaciante,35,1.58
+Iquitos,Nauta,ferry,surcada,vaciante,100,6.8675
+Requena,Jenaro Herrera,lancha,surcada,vaciante,35,4.160556
+Bretaña,Requena,rapido,bajada,vaciante,190,6.411111
+Iquitos,Jenaro Herrera,rapido,surcada,creciente,135,4.649722
+Bretaña,Nauta,lancha,bajada,vaciante,260,19.7075
+Iquitos,Requena,rapido,surcada,creciente,160,5.708611
+Iquitos,Bretaña,ferry,surcada,vaciante,350,28.277222
+Iquitos,Requena,rapido,surcada,creciente,160,6.867778
+Nauta,Bretaña,rapido,surcada,vaciante,260,11.674167
+Bretaña,Jenaro Herrera,lancha,bajada,vaciante,225,16.889167
+Jenaro Herrera,Iquitos,rapido,bajada,vaciante,135,4.391944
+Jenaro Herrera,Requena,lancha,bajada,creciente,35,2.323056
+Nauta,Bretaña,rapido,surcada,creciente,260,10.786944
+Requena,Bretaña,rapido,surcada,vaciante,190,7.860556
+Requena,Bretaña,rapido,surcada,vaciante,190,7.720278
+Requena,Iquitos,rapido,bajada,creciente,160,5.081111
+Jenaro Herrera,Requena,ferry,bajada,creciente,35,2.293056
+Bretaña,Requena,rapido,bajada,creciente,190,5.138611
+Iquitos,Jenaro Herrera,ferry,surcada,creciente,135,8.576667
+Requena,Jenaro Herrera,rapido,surcada,creciente,35,1.810556
+Bretaña,Nauta,ferry,bajada,creciente,260,12.714167
+Iquitos,Jenaro Herrera,ferry,surcada,creciente,135,10.3975
+Bretaña,Iquitos,lancha,bajada,vaciante,350,22.755278
+Jenaro Herrera,Requena,lancha,bajada,vaciante,35,3.150833
+Requena,Bretaña,lancha,surcada,creciente,190,19.858056
+Tamshiyacu,Iquitos,ferry,bajada,creciente,35,2.368889
+Requena,Iquitos,lancha,bajada,vaciante,160,12.222778
+Iquitos,Tamshiyacu,rapido,surcada,vaciante,35,1.721111
+Requena,Jenaro Herrera,ferry,surcada,vaciante,35,2.843611
+Requena,Iquitos,lancha,bajada,creciente,160,11.424167
+Iquitos,Requena,lancha,surcada,creciente,160,14.070833
+Iquitos,Bretaña,rapido,surcada,vaciante,350,13.450278
+Iquitos,Requena,rapido,surcada,creciente,160,5.9075
+Nauta,Iquitos,lancha,bajada,creciente,100,7.077778
+Tamshiyacu,Bretaña,ferry,surcada,creciente,315,17.398056
+Nauta,Bretaña,rapido,surcada,creciente,260,8.373889
+Iquitos,Jenaro Herrera,rapido,surcada,vaciante,135,6.465833
+Tamshiyacu,Bretaña,rapido,surcada,vaciante,315,14.017222
+Iquitos,Jenaro Herrera,ferry,surcada,creciente,135,8.468056
+Iquitos,Requena,ferry,surcada,creciente,160,10.692778
+Nauta,Bretaña,lancha,surcada,creciente,260,21.9525
+Bretaña,Tamshiyacu,rapido,bajada,vaciante,315,9.226389
+Bretaña,Tamshiyacu,lancha,bajada,vaciante,315,24.394167
+Requena,Iquitos,ferry,bajada,vaciante,160,8.686944
+Jenaro Herrera,Iquitos,rapido,bajada,creciente,135,3.069167
+Requena,Jenaro Herrera,rapido,surcada,creciente,35,2.096389
+Tamshiyacu,Iquitos,ferry,bajada,vaciante,35,2.299167
+Nauta,Iquitos,rapido,bajada,vaciante,100,2.722222
+Bretaña,Nauta,rapido,bajada,vaciante,260,7.872222
+Jenaro Herrera,Requena,ferry,bajada,creciente,35,2.139167
+Bretaña,Tamshiyacu,rapido,bajada,vaciante,315,8.704444
+Bretaña,Jenaro Herrera,lancha,bajada,creciente,225,15.734722
+Bretaña,Nauta,rapido,bajada,creciente,260,5.806389
+Iquitos,Jenaro Herrera,ferry,surcada,vaciante,135,8.9175
+Iquitos,Bretaña,lancha,surcada,vaciante,350,36.113889
+Requena,Jenaro Herrera,ferry,surcada,creciente,35,2.713333
+Bretaña,Requena,rapido,bajada,vaciante,190,5.307222
+Bretaña,Nauta,ferry,bajada,creciente,260,12.598056
+Iquitos,Requena,lancha,surcada,vaciante,160,15.204722
+Jenaro Herrera,Requena,rapido,bajada,creciente,35,1.173056
+Iquitos,Jenaro Herrera,ferry,surcada,creciente,135,8.776111
+Jenaro Herrera,Requena,ferry,bajada,creciente,35,1.732778
+Iquitos,Requena,ferry,surcada,vaciante,160,11.161667
+Nauta,Bretaña,lancha,surcada,creciente,260,28.719722
+Jenaro Herrera,Requena,rapido,bajada,vaciante,35,1.411944
+Bretaña,Iquitos,lancha,bajada,creciente,350,25.071389
+Iquitos,Tamshiyacu,lancha,surcada,creciente,35,3.2175
+Nauta,Iquitos,lancha,bajada,creciente,100,7.638056
+Iquitos,Bretaña,lancha,surcada,creciente,350,33.281389
+Bretaña,Jenaro Herrera,rapido,bajada,vaciante,225,6.945
+Tamshiyacu,Iquitos,lancha,bajada,vaciante,35,2.918333
+Jenaro Herrera,Requena,ferry,bajada,creciente,35,2.245278
+Bretaña,Iquitos,lancha,bajada,creciente,350,21.566389
+Tamshiyacu,Iquitos,rapido,bajada,creciente,35,1.566389
+Iquitos,Nauta,lancha,surcada,vaciante,100,11.466111
+Iquitos,Nauta,ferry,surcada,vaciante,100,7.757222
+Bretaña,Nauta,lancha,bajada,creciente,260,19.828611
+Requena,Iquitos,ferry,bajada,vaciante,160,9.120833
+Tamshiyacu,Bretaña,rapido,surcada,vaciante,315,11.266944
+Requena,Jenaro Herrera,rapido,surcada,creciente,35,1.537222
+Bretaña,Tamshiyacu,rapido,bajada,creciente,315,7.511944
+Iquitos,Bretaña,lancha,surcada,vaciante,350,39.878889
+Bretaña,Requena,rapido,bajada,vaciante,190,5.727222
+Tamshiyacu,Iquitos,ferry,bajada,vaciante,35,2.290833
+Tamshiyacu,Bretaña,ferry,surcada,creciente,315,23.303889
+Bretaña,Requena,rapido,bajada,creciente,190,5.285
+Bretaña,Nauta,lancha,bajada,creciente,260,15.735556
+Bretaña,Requena,lancha,bajada,creciente,190,13.234444
+Jenaro Herrera,Iquitos,ferry,bajada,vaciante,135,6.046111
+Jenaro Herrera,Iquitos,lancha,bajada,creciente,135,8.915556
+Bretaña,Tamshiyacu,rapido,bajada,creciente,315,9.566111
+Bretaña,Requena,ferry,bajada,creciente,190,8.289167
+Jenaro Herrera,Bretaña,rapido,surcada,creciente,225,9.718889
+Jenaro Herrera,Iquitos,ferry,bajada,creciente,135,6.608889
+Iquitos,Requena,rapido,surcada,vaciante,160,7.191667
+Jenaro Herrera,Iquitos,ferry,bajada,vaciante,135,6.561944
+Bretaña,Requena,rapido,bajada,creciente,190,5.500278
+Bretaña,Jenaro Herrera,ferry,bajada,vaciante,225,12.391667
+Bretaña,Jenaro Herrera,lancha,bajada,creciente,225,15.912778
+Jenaro Herrera,Requena,lancha,bajada,creciente,35,3.3725
+Iquitos,Tamshiyacu,rapido,surcada,creciente,35,1.566389
+Requena,Bretaña,rapido,surcada,creciente,190,6.993611
+Iquitos,Bretaña,rapido,surcada,creciente,350,12.708889
+Jenaro Herrera,Iquitos,ferry,bajada,creciente,135,5.538611
+Tamshiyacu,Iquitos,ferry,bajada,creciente,35,2.520556
+Bretaña,Jenaro Herrera,rapido,bajada,vaciante,225,6.878889
+Iquitos,Tamshiyacu,rapido,surcada,creciente,35,1.8725
+Tamshiyacu,Bretaña,lancha,surcada,vaciante,315,33.987222
+Iquitos,Tamshiyacu,ferry,surcada,creciente,35,2.334167
+Jenaro Herrera,Bretaña,rapido,surcada,creciente,225,8.763889
+Bretaña,Tamshiyacu,rapido,bajada,vaciante,315,8.203889
+Iquitos,Bretaña,rapido,surcada,creciente,350,12.092778
+Iquitos,Nauta,ferry,surcada,vaciante,100,8.173333
+Requena,Jenaro Herrera,rapido,surcada,creciente,35,1.496667
+Nauta,Iquitos,ferry,bajada,vaciante,100,5.110833
+Bretaña,Jenaro Herrera,rapido,bajada,creciente,225,6.566944
+Tamshiyacu,Bretaña,lancha,surcada,creciente,315,26.04
+Nauta,Bretaña,lancha,surcada,creciente,260,21.325278
+Jenaro Herrera,Iquitos,lancha,bajada,vaciante,135,8.929167
+Iquitos,Jenaro Herrera,rapido,surcada,creciente,135,5.668333
+Requena,Jenaro Herrera,rapido,surcada,vaciante,35,1.301944
+Requena,Bretaña,lancha,surcada,vaciante,190,22.7275
+Iquitos,Bretaña,rapido,surcada,vaciante,350,14.370278
+Requena,Bretaña,lancha,surcada,vaciante,190,18.369444
+Requena,Iquitos,ferry,bajada,creciente,160,8.094444
+Bretaña,Nauta,rapido,bajada,creciente,260,6.800278
+Requena,Jenaro Herrera,rapido,surcada,vaciante,35,1.432222
+Bretaña,Iquitos,lancha,bajada,creciente,350,20.957222
+Jenaro Herrera,Iquitos,lancha,bajada,creciente,135,9.145278
+Requena,Bretaña,lancha,surcada,creciente,190,19.065556
+Nauta,Iquitos,ferry,bajada,creciente,100,4.9475
+Requena,Iquitos,lancha,bajada,vaciante,160,11.701389
+Requena,Jenaro Herrera,rapido,surcada,vaciante,35,1.491111
+Iquitos,Bretaña,ferry,surcada,vaciante,350,23.9175
+Bretaña,Requena,lancha,bajada,creciente,190,12.595833
+Bretaña,Tamshiyacu,rapido,bajada,creciente,315,7.531389
+Jenaro Herrera,Bretaña,ferry,surcada,creciente,225,14.248333
+Jenaro Herrera,Requena,lancha,bajada,creciente,35,2.825278
+Iquitos,Requena,rapido,surcada,creciente,160,5.781111
+Jenaro Herrera,Iquitos,lancha,bajada,creciente,135,9.495
+Jenaro Herrera,Bretaña,lancha,surcada,creciente,225,24.677222
+Iquitos,Bretaña,lancha,surcada,creciente,350,29.867778
+Bretaña,Nauta,lancha,bajada,creciente,260,19.016111
+Tamshiyacu,Iquitos,rapido,bajada,creciente,35,1.215
+Nauta,Bretaña,ferry,surcada,creciente,260,18.506667
+Requena,Bretaña,lancha,surcada,creciente,190,20.902222
+Requena,Jenaro Herrera,lancha,surcada,creciente,35,3.9075
+Tamshiyacu,Bretaña,rapido,surcada,creciente,315,12.502778
+Tamshiyacu,Iquitos,lancha,bajada,vaciante,35,3.156944
+Requena,Iquitos,rapido,bajada,creciente,160,5.338056
+Tamshiyacu,Bretaña,ferry,surcada,creciente,315,19.937222
+Jenaro Herrera,Iquitos,ferry,bajada,vaciante,135,6.208056
+Jenaro Herrera,Bretaña,ferry,surcada,vaciante,225,15.756389
+Bretaña,Requena,lancha,bajada,creciente,190,14.434167
+Bretaña,Iquitos,ferry,bajada,creciente,350,18.339167
+Bretaña,Nauta,ferry,bajada,creciente,260,10.778333
+Bretaña,Requena,rapido,bajada,vaciante,190,5.458611

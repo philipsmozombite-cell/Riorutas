@@ -1,0 +1,15 @@
+         origen  destino  ... distancia_km duracion_horas
+count       480      480  ...   480.000000     480.000000
+unique        4        4  ...          NaN            NaN
+top     iquitos  iquitos  ...          NaN            NaN
+freq        157      191  ...          NaN            NaN
+mean        NaN      NaN  ...   182.697917      12.225083
+std         NaN      NaN  ...    81.074867       7.059680
+min         NaN      NaN  ...    95.000000       2.630000
+25%         NaN      NaN  ...   160.000000       6.890000
+50%         NaN      NaN  ...   160.000000      10.650000
+75%         NaN      NaN  ...   160.000000      16.050000
+max         NaN      NaN  ...   320.000000      35.550000
+
+[11 rows x 7 columns]
+MAE modelo: 0.5980271735787391 MAE base: 5.356169704861112

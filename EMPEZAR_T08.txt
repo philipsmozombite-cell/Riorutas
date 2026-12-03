@@ -1,0 +1,13 @@
+RIO RUTAS - T08
+
+1. Descomprimir el ZIP y abrir tarea-08 en VS Code.
+2. Encender MySQL en XAMPP. Si ya existe riorutas de T07, no importar otra vez los datos.
+3. Ejecutar .\instalar.bat y luego .\iniciar.bat.
+4. Abrir http://localhost:5173/clasificar y http://localhost:8000/api/clasificaciones/
+5. Los modelos entrenados ya están incluidos. Las pruebas web y sus resultados están en README.md.
+6. Abrir tarea-08/android en Android Studio, JDK 17, SDK 35, Gradle 8.9. No incluye Gradle Wrapper.
+7. Probar Android y verificar historial. Para mejorar el modelo consultar ml/teachable-machine/README.md.
+
+Pendiente: Android, evaluación independiente, enlace Drive y métricas del segundo entrenamiento. Video omitido según indicación comunicada por la estudiante.
+
+8. Pruebas automáticas: ver README.md, sección "Pruebas automáticas".

@@ -1,0 +1,1 @@
+Modelo TF.js exportado e incluido. Reemplazar los tres archivos juntos al reentrenar.
